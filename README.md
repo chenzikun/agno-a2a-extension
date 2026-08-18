@@ -1,3 +1,5 @@
+
+
 # AI-Agents Platform - Agno A2A Extension
 
 A powerful AI agent framework for building, managing, and deploying intelligent agent applications. Based on the Agno framework and A2A protocol, providing complete agent-to-agent communication and team collaboration capabilities.
@@ -19,6 +21,8 @@ A powerful AI agent framework for building, managing, and deploying intelligent 
 
 bash quick_start.sh
 ```
+
+The quick start script installs the package, starts the example agent and team servers, and runs the A2A tests.
 
 ### Basic Usage
 
@@ -181,4 +185,4 @@ Welcome to submit Issues and Pull Requests!
 - A2A protocol support
 - Agent and Team servers
 - Complete REST API
-- Web testing interface 
+- Web testing interface
